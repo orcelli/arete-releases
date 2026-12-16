@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "notes": {
+      "pt-BR": [
+        "Primeira atualização entregue pelo próprio app, sem reinstalar.",
+        "Seus treinos e configurações continuam exatamente como estavam."
+      ],
+      "en": [
+        "First update delivered inside the app, no reinstall needed.",
+        "Your workouts and settings stay exactly as they were."
+      ]
+    }
+  },
+  {
     "version": "1.0.0",
     "date": "2026-12-16",
     "notes": {
