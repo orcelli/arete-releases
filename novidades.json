@@ -1,0 +1,18 @@
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-16",
+    "notes": {
+      "pt-BR": [
+        "Primeira versão do ARETE: treinos, séries, descanso, recordes, XP e níveis.",
+        "Evolução por exercício, peso corporal, semana e catálogo de exercícios.",
+        "Cópias de segurança automáticas e atualizações sem perder dados."
+      ],
+      "en": [
+        "First ARETE release: workouts, sets, rest, records, XP and levels.",
+        "Per-exercise progress, body weight, week view and exercise catalog.",
+        "Automatic backups and updates that never lose your data."
+      ]
+    }
+  }
+]
