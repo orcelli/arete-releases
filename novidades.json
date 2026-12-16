@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.2",
+    "date": "2026-12-16",
+    "notes": {
+      "pt-BR": [
+        "Corrige o app que fechava ao abrir em alguns celulares.",
+        "Todo APK novo agora é testado abrindo num Android de verdade antes de ser publicado."
+      ],
+      "en": [
+        "Fixes the app closing right after opening on some phones.",
+        "Every new APK is now tested on a real Android system before it is published."
+      ]
+    }
+  },
+  {
     "version": "1.0.1",
     "date": "2026-12-16",
     "notes": {
