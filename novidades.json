@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.3",
+    "date": "2026-12-16",
+    "notes": {
+      "pt-BR": [
+        "Mini gráficos se ajustam a telas estreitas.",
+        "Nomes longos de exercícios quebram a linha com hífen, sem cortar letras."
+      ],
+      "en": [
+        "Mini charts adapt to narrow screens.",
+        "Long exercise names wrap with a hyphen instead of being cut."
+      ]
+    }
+  },
+  {
     "version": "1.0.2",
     "date": "2026-12-16",
     "notes": {
